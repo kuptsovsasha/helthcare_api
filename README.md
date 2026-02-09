@@ -22,6 +22,9 @@ A Django REST Framework service for managing homecare visits between caregivers 
 
 ## Quick Start
 
+- email: admin@example.com
+- password: admin
+
 ### With Docker
 
 ```bash
