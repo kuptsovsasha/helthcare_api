@@ -21,3 +21,6 @@ staticfiles/
 
 # VS Code settings
 .vscode/
+
+# celery beat schedule file
+celerybeat-schedule
